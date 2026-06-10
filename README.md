@@ -1,4 +1,4 @@
-# Markdownify
+# Markdownify V1
 
 **The only markdown editor you will ever need.**
 
@@ -68,11 +68,6 @@ The editor features a clean, intuitive interface with split-pane editing and liv
 ## 📄 License
 
 This project is licensed under the [MIT License](https://choosealicense.com/licenses/mit/).
-
-## 🔗 Links
-
-- **GitHub Repository**: [rainboestrykr/markdownify](https://github.com/rainboestrykr/markdownify)
-- **Product Hunt**: [Markdownify on Product Hunt](https://www.producthunt.com/posts/markdownify-2)
 
 ---
 
